@@ -6,6 +6,10 @@ MPT installs Lua programs directly from GitHub using `wget`, supports multiple r
 
 ---
 
+##⚠️ This is still a beta, it was tested by me but may not have every feature people may need. Future versions will get more features.
+
+---
+
 ## ✨ Features
 
 - Install packages from GitHub
